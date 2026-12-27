@@ -1,3 +1,6 @@
+> [!WARNING]
+> This project is no longer maintained. Its successor, **JuxPlatform (jux-platform)**, is currently in development and will be available soon.
+
 <div align="center">
 
 # skia-fx
